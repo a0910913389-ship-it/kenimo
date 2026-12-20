@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>متجر كنيمو | اشتراكات نتفليكس وشاهد وسناب شات بلس وشحن الكهرباء</title>
-<meta name="claude:search" content="متجر كنيمو متجر ليبي فاخر لبيع اشتراكات نتفليكس وشاهد وسناب شات بلس وشحن عدادات الكهرباء. جداول أسعار واضحة بالدينار الليبي، والدفع بالتحويل المصرفي أو رصيد ليبيانا، وإرسال الطلب مع الإيصال عبر واتساب. تصميم داكن بلمسة ذهبية.">
+<meta name="claude:search" content="متجر كنيمو متجر ليبي فاخر لبيع اشتراكات نتفليكس وشاهد وسناب شات بلس وشحن عدادات الكهرباء. جداول أسعار واضحة بالدينار الليبي، والدفع بالتحويل المصرفي أو رصيد ليبيانا، وإرسال الطلب عبر واتساب. تصميم داكن بلمسة ذهبية.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;800;900&family=Reem+Kufi:wght@500;700&display=swap">
 <style>
 :root{--bg:#0b0b0c;--card:#131315;--fg:#f4efe6;--mut:#9d968a;--line:#2b2822;--gold:#d4af5f;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -62,6 +62,15 @@ option{background:#151517;color:#f4efe6}
 .note{color:var(--mut);font-size:14px;margin-top:10px}
 footer{padding:30px 0 90px;text-align:center;color:var(--mut);font-size:14px}
 .wa{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--gold);color:#0b0b0c;border-radius:999px;padding:12px 20px;font-weight:800;text-decoration:none;z-index:5}
+.pmsel{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pmsel button{font:inherit;font-weight:800;padding:14px 8px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}.pmsel button.on{background:var(--gold);color:#0b0b0c;border-color:var(--gold)}
+.gate{margin-top:16px;border:1px dashed var(--gold);border-radius:14px;padding:26px 16px;text-align:center;color:var(--gold)}
+#plist{margin-top:18px}
+#plist[data-p] .th,#plist[data-p] .plan{grid-template-columns:1fr 1fr}
+#plist[data-p] .plan b{font-size:30px}
+#plist[data-p="bank"] .th span:nth-child(3),#plist[data-p="bank"] .plan b:nth-of-type(2){display:none}
+#plist[data-p="lib"] .th span:nth-child(2),#plist[data-p="lib"] .plan b:nth-of-type(1){display:none}
+#plist[data-p="lib"] .chips{opacity:.3;pointer-events:none}
+.info{margin-top:12px;border:1px solid var(--gold);border-radius:12px;padding:14px;background:var(--card);line-height:1.9}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -90,7 +99,11 @@ footer{padding:30px 0 90px;text-align:center;color:var(--mut);font-size:14px}
 
 <section id="prices"><div class="w">
 <h2 class="k">الأسعار</h2>
-<p class="sub">اضغط على الباقة التي تريدها لتبدأ الطلب.</p>
+<p class="sub">اختر طريقة الدفع أولاً لتظهر لك الأسعار النهائية.</p>
+<div class="pmsel" id="pmsel"><button type="button" data-p="bank">تحويل مصرفي</button><button type="button" data-p="lib">رصيد ليبيانا</button></div>
+<div class="gate" id="gate">اختر طريقة الدفع من الأعلى لعرض الأسعار</div>
+<div id="plist" class="hide">
+<p class="hint">اضغط على الباقة التي تريدها لتبدأ الطلب.</p>
 
 <article class="card">
 <div class="ch"><svg class="lg" viewBox="0 0 64 64"><use href="#l-net"/></svg><div><h3>نتفليكس</h3><p>اشتراك شهري</p></div></div>
@@ -121,6 +134,7 @@ footer{padding:30px 0 90px;text-align:center;color:var(--mut);font-size:14px}
 </div>
 <span class="tag">تحويل مصرفي فقط</span>
 </article>
+</div>
 </div></section>
 
 <section><div class="w">
@@ -129,7 +143,7 @@ footer{padding:30px 0 90px;text-align:center;color:var(--mut);font-size:14px}
 <ol>
 <li>اختر الباقة وطريقة الدفع.</li>
 <li>حوّل المبلغ حسب البيانات التي تظهر لك.</li>
-<li>ارفع صورة إيصال التحويل وأرسل الطلب.</li>
+<li>أرسل طلبك عبر واتساب.</li>
 <li>نؤكد الدفع ونسلّم طلبك خلال 5 دقائق إلى نصف ساعة.</li>
 </ol>
 </div></section>
@@ -153,11 +167,9 @@ footer{padding:30px 0 90px;text-align:center;color:var(--mut);font-size:14px}
 
 <div class="tot hide" id="tot"></div>
 <div class="pay hide" id="pay"></div>
-<label for="rc">صور إيصال التحويل (يمكن اختيار أكثر من صورة)</label><input id="rc" type="file" accept="image/*" multiple>
-<img id="prev" alt="معاينة الإيصال" class="hide" style="max-width:100%;max-height:220px;margin-top:10px;border:1px solid var(--line);border-radius:10px">
 <div class="err" id="err" role="alert"></div>
-<button class="btn" id="send" type="button" style="width:100%;margin-top:8px">أرسل الطلب مع الإيصال</button>
-<p class="note">حوّل المبلغ أولاً، ثم ارفع صورة الإيصال لإرسال الطلب. لن يبدأ التنفيذ قبل تأكيد الدفع.</p>
+<button class="btn" id="send" type="button" style="width:100%;margin-top:8px">أرسل الطلب عبر واتساب</button>
+<p class="note">حوّل المبلغ أولاً، ثم اضغط إرسال ليفتح واتساب برسالة طلبك. لن يبدأ التنفيذ قبل تأكيد الدفع.</p>
 </div></section>
 
 <footer><div class="w">متجر كنيمو · ليبيا<br>واتساب: 0928617654</div></footer>
@@ -169,11 +181,17 @@ var S={net:{n:"نتفليكس (شهر)",bank:35,lib:45},sha:{n:"شاهد (شهر
 var $=function(i){return document.getElementById(i)};
 function cp(t,b){try{navigator.clipboard.writeText(t).then(function(){var o=b.textContent;b.textContent="تم النسخ";setTimeout(function(){b.textContent=o},1500)})}catch(e){}}
 function rows(a){return a.map(function(r){return '<div class="row"><span>'+r[0]+'</span>'+(r[2]?'<code>'+r[1]+'</code><button type="button" data-c="'+r[1]+'">نسخ</button>':'<b>'+r[1]+'</b>')+'</div>'}).join("")}
+function showPm(p){
+  document.querySelectorAll("#pmsel button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-p")===p)});
+  if(p){$("plist").setAttribute("data-p",p);$("plist").classList.remove("hide");$("gate").classList.add("hide")}
+}
+function setPm(p){$("pm").value=p;try{localStorage.setItem("kpm",p)}catch(e){}upd()}
 function upd(){
   var s=$("svc").value;
   $("pm").querySelector('option[value="lib"]').disabled=(s==="elec");
   if(s==="elec")$("pm").value="bank";
   var p=$("pm").value,t=$("tot"),y=$("pay");
+  showPm(p);
   $("elecf").classList.toggle("hide",s!=="elec");
   var price=null,txt="";
   if(s&&S[s]&&S[s][p]){price=S[s][p];txt=price+" د.ل"}
@@ -182,7 +200,7 @@ function upd(){
   if(p==="bank"){y.classList.remove("hide");y.innerHTML="<p>حوّل المبلغ إلى:</p>"+rows([["المصرف","مصرف شمال أفريقيا"],["اسم صاحب الحساب","محمد كنيمر"],["رقم الحساب","009011564777012",1],["رقم الآيبان","LY09007009009011564777012",1]])}
   else if(p==="lib"){y.classList.remove("hide");
     if(price){var pt=[],r=Math.round(price*100)/100;while(r>0){var a1=Math.min(50,r);pt.push(a1);r=Math.round((r-a1)*100)/100}
-      var h="<p>"+(pt.length>1?"الحد الأقصى للتحويل 50 د.ل، لذلك نفّذ "+pt.length+" تحويلات منفصلة، كل واحد برمزه، ثم صوّر رسالة تأكيد كل تحويل وارفعها كلها:":"اتصل بالرمز التالي من خط ليبيانا الخاص بك، ثم صوّر رسالة التأكيد وارفعها:")+"</p>";
+      var h="<p>"+(pt.length>1?"الحد الأقصى للتحويل 50 د.ل، لذلك نفّذ "+pt.length+" تحويلات منفصلة، كل واحد برمزه:":"اتصل بالرمز التالي من خط ليبيانا الخاص بك:")+"</p>";
       pt.forEach(function(a2,i){var cd="*122*0928617654*"+Math.round(a2*1000)+"*1#";h+=(pt.length>1?"<p class='note'><b>التحويل "+(i+1)+" من "+pt.length+" ("+a2+" د.ل)</b></p>":"")+rows([["الرمز",cd,1]])+'<a class="btn" style="display:block;text-align:center;margin:12px 0" href="tel:'+cd.replace("#","%23")+'">اتصل الآن</a>'});
       y.innerHTML=h}
     else{y.innerHTML="<p>اختر الخدمة لإظهار رمز الاتصال.</p>"}}
@@ -190,7 +208,8 @@ function upd(){
   y.querySelectorAll("button").forEach(function(b){b.onclick=function(){cp(b.getAttribute("data-c"),b)}});
 }
 ["svc","pm","amt"].forEach(function(i){$(i).addEventListener("change",upd)});
-$("rc").addEventListener("change",function(){var f=this.files[0],p=$("prev");if(f&&f.type.indexOf("image/")===0){p.src=URL.createObjectURL(f);p.classList.remove("hide")}else{p.classList.add("hide")}});
+document.querySelectorAll("#pmsel button").forEach(function(b){b.addEventListener("click",function(){setPm(b.getAttribute("data-p"))})});
+try{var sp=localStorage.getItem("kpm");if(sp==="bank"||sp==="lib")setPm(sp)}catch(e){}
 document.querySelectorAll("[data-s]").forEach(function(b){b.addEventListener("click",function(){
   $("svc").value=b.getAttribute("data-s");
   if(b.getAttribute("data-a"))$("amt").value=b.getAttribute("data-a");
@@ -202,20 +221,14 @@ $("send").addEventListener("click",function(){
   if(!p){e.textContent="اختر طريقة الدفع.";return}
   if(s==="elec"){if(!$("meter").value.trim()){e.textContent="أدخل رقم العداد.";return}if(!(parseFloat($("amt").value)>0)){e.textContent="اختر المبلغ المطلوب شحنه.";return}}
   if(ph.replace(/\D/g,"").length<9){e.textContent="أدخل رقم هاتف صحيح.";return}
-  var f=$("rc").files[0],fs=Array.prototype.slice.call($("rc").files);
-  if(!f){e.textContent="ارفع صورة إيصال التحويل أولاً.";return}
-  if(fs.some(function(x){return x.type.indexOf("image/")!==0})){e.textContent="الملف المرفوع ليس صورة.";return}
-  if(fs.some(function(x){return x.size>10*1024*1024})){e.textContent="حجم الصورة كبير، الحد الأقصى 10 ميغابايت.";return}
   e.textContent="";
   var L=["طلب جديد من متجر كنيمو","الخدمة: "+S[s].n,"طريقة الدفع: "+(p==="bank"?"تحويل مصرفي":"رصيد ليبيانا")];
   if(S[s][p])L.push("السعر: "+S[s][p]+" د.ل");
   if(p==="lib"&&S[s][p]>50)L.push("عدد تحويلات ليبيانا: "+Math.ceil(S[s][p]/50));
   if(s==="elec"){L.push("رقم العداد: "+$("meter").value.trim());L.push("المبلغ: "+$("amt").value+" د.ل")}
   if(nm)L.push("الاسم: "+nm);
-  L.push("الهاتف: "+ph,"صورة إيصال التحويل مرفقة.");
-  var txt=L.join("\n"),fb=function(){window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(txt),"_blank");e.textContent="أرفق صورة الإيصال في محادثة واتساب لإكمال الطلب."};
-  try{if(navigator.canShare&&navigator.canShare({files:fs})){e.textContent="اختر واتساب ثم محادثة المتجر (0928617654) لإرسال الطلب مع الإيصال.";navigator.share({files:fs,text:txt}).catch(function(x){if(x&&x.name!=="AbortError")fb()});return}}catch(x){}
-  fb();
+  L.push("الهاتف: "+ph);
+  window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(L.join("\n")),"_blank");
 });
 </script>
 </body>

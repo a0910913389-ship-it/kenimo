@@ -3,233 +3,224 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>متجر كنيمو | اشتراكات نتفليكس وشاهد وسناب شات بلس وشحن الكهرباء</title>
-<meta name="claude:search" content="متجر كنيمو متجر ليبي فاخر لبيع اشتراكات نتفليكس وشاهد وسناب شات بلس وشحن عدادات الكهرباء. جداول أسعار واضحة بالدينار الليبي، والدفع بالتحويل المصرفي أو رصيد ليبيانا، وإرسال الطلب عبر واتساب. تصميم داكن بلمسة ذهبية.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;800;900&family=Reem+Kufi:wght@500;700&display=swap">
+<title>متجر كنيمو | نتفليكس، شاهد، شات جي بي تي، تليجرام، سناب شات بلس، شحن الكهرباء</title>
+<meta name="claude:search" content="متجر كنيمو متجر ليبي للاشتراكات الرقمية: نتفليكس وشاهد وشات جي بي تي وتفعيل تليجرام وسناب شات بلس وشحن عدادات الكهرباء. سلة طلبات، أسعار بالدينار الليبي، الدفع بالتحويل المصرفي أو رصيد ليبيانا، وإرسال الطلب عبر واتساب. تصميم نظيف أبيض وأسود.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;800;900&display=swap">
 <style>
-:root{--bg:#0b0b0c;--card:#131315;--fg:#f4efe6;--mut:#9d968a;--line:#2b2822;--gold:#d4af5f;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--ac:#1f4e5f;--bg:#f3f6f6;--c:#fff;--fg:#111;--mut:#6b6b68;--line:#e3e3df;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);color:var(--fg);font-family:"Tajawal",Tahoma,Arial,sans-serif;line-height:1.7;font-size:16px}
-.w{max-width:760px;margin:0 auto;padding:0 20px}
-.k{font-family:"Reem Kufi","Tajawal",Tahoma,sans-serif;font-weight:700}
-header{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
-header b{font-size:22px;color:var(--gold)}
-header a{color:var(--gold);text-decoration:none;font-weight:500}
-.hero{text-align:center;padding:56px 0 44px}
-.hero h1{margin:0;font-size:clamp(88px,30vw,200px);line-height:1.05;color:var(--gold)}
-.hero p{margin:6px auto 26px;max-width:26ch;font-size:19px}
-.logos{display:flex;justify-content:center;gap:14px;margin-top:34px}
-.lg{width:56px;height:56px;border-radius:14px;flex:none}
-.btn{display:inline-block;background:var(--gold);color:#0b0b0c;border:0;border-radius:12px;padding:14px 30px;font:inherit;font-weight:800;font-size:17px;cursor:pointer;text-decoration:none}
-.btn:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.band{background:var(--card);color:var(--gold);padding:14px 0;text-align:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-section{padding:46px 0;border-bottom:1px solid var(--line)}
-h2{font-size:30px;margin:0 0 6px}
-h2:after{content:"";display:block;width:46px;height:3px;background:var(--gold);margin-top:8px}
-.sub{color:var(--mut);margin:0 0 22px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:16px}
-.ch{display:flex;align-items:center;gap:14px;margin-bottom:14px}
-.ch h3{margin:0;font-size:22px;font-weight:800}
-.ch p{margin:0;color:var(--mut);font-size:14px}
-.th,.plan{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:8px;align-items:center;text-align:center}
-.th{color:var(--mut);font-size:13px;padding:0 12px 8px}
-.th span:first-child,.plan span{text-align:right}
-.plan{width:100%;font:inherit;color:var(--fg);background:#0e0e10;border:1px solid var(--line);border-radius:12px;padding:12px;margin-top:8px;cursor:pointer}
-.plan:hover,.chip:hover{border-color:var(--gold)}
-.plan span{font-weight:500}
-.plan b,.chip{font-size:26px;font-weight:900;color:var(--gold);line-height:1.1}
-i{font-style:normal;font-size:13px;font-weight:500;color:var(--mut);margin-right:3px}
-.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
-.chip{font:inherit;font-size:24px;font-weight:900;color:var(--gold);background:#0e0e10;border:1px solid var(--line);border-radius:12px;padding:14px 4px;cursor:pointer}
-.tag{display:inline-block;margin-top:12px;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:2px 14px;font-size:14px}
-.hint{color:var(--mut);font-size:14px;text-align:center;margin-top:4px}
-ol{margin:0;padding:0;list-style:none;display:grid;gap:14px;counter-reset:s}
-ol li{counter-increment:s;padding-right:46px;position:relative}
-ol li:before{content:counter(s);position:absolute;right:0;top:0;width:34px;height:34px;border:1px solid var(--gold);color:var(--gold);border-radius:50%;display:grid;place-items:center;font-weight:800}
-label{display:block;font-weight:500;margin:16px 0 6px}
-input,select{width:100%;padding:13px 12px;font:inherit;color:var(--fg);background:var(--card);border:1px solid #3a352b;border-radius:10px}
-option{background:#151517;color:#f4efe6}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Tajawal",Tahoma,Arial,sans-serif;line-height:1.7;padding-bottom:calc(90px + env(safe-area-inset-bottom,0px))}
+.w{max-width:760px;margin:0 auto;padding:0 16px}
+header{background:var(--c);border-bottom:1px solid var(--line);position:sticky;top:env(safe-area-inset-top,0px);z-index:9}
+header .w{display:flex;justify-content:space-between;align-items:center;height:58px}
+header b{font-size:22px;font-weight:900}
+.cb{position:relative;background:var(--ac);color:#fff;border:0;border-radius:10px;padding:8px 16px;font:inherit;font-weight:800;cursor:pointer;text-decoration:none}
+.cb span{background:#fff;color:#111;border-radius:99px;padding:0 8px;margin-right:6px;font-size:13px}
+.hero{background:var(--ac);color:#fff;padding:34px 0 30px;border-radius:0 0 24px 24px}
+.hero h1{margin:0;font-size:34px;font-weight:900}
+.hero p{margin:6px 0 16px;color:#dbe7ea}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid rgba(255,255,255,.45);border-radius:99px;padding:3px 12px;font-size:14px}
+.tg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:22px 0 6px}
+.tg button{font:inherit;font-weight:800;padding:13px 6px;border-radius:12px;border:1px solid var(--line);background:var(--c);color:var(--fg);cursor:pointer}
+.tg button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+h2{font-size:24px;font-weight:900;margin:26px 0 12px}
+.grid{display:grid;gap:14px}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--c);border:1px solid var(--line);border-radius:18px;padding:16px}
+.ch{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.lg{width:52px;height:52px;border-radius:13px;flex:none}
+.ch h3{margin:0;font-size:19px;font-weight:800}
+.ch p{margin:0;color:var(--mut);font-size:13px}
+.pl{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+.pl span{flex:1;font-weight:500}
+.pl small{display:block;color:var(--mut);font-size:12px;font-weight:400}
+.pl b{font-size:20px;font-weight:900}
+i{font-style:normal;font-size:12px;color:var(--mut);font-weight:500;margin-right:3px}
+.pl button,.q button{background:var(--ac);color:#fff;border:0;border-radius:9px;padding:7px 14px;font:inherit;font-weight:800;cursor:pointer}
+.ci{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+.ci>span{flex:1}
+.q{display:flex;align-items:center;gap:8px}
+.q button{padding:2px 11px;font-size:18px}
+label{display:block;font-weight:500;margin:14px 0 5px}
+input{width:100%;padding:12px;font:inherit;border:1px solid #cfcfca;border-radius:10px;background:#fff;color:var(--fg)}
+.sub{border:1px solid var(--line);border-radius:12px;padding:4px 14px 12px;margin-top:14px;background:#fafaf8}
 .hide{display:none}
-.tot{margin-top:20px;padding:16px;border:1px solid var(--gold);border-radius:12px;color:var(--gold);font-weight:800;font-size:22px}
-.tot span{display:block;font-weight:400;font-size:14px;color:var(--mut)}
-.pay{margin-top:16px;border:1px dashed var(--gold);border-radius:14px;padding:16px;background:var(--card)}
-.pay p{margin:0 0 8px;font-weight:500}
+.tot{display:flex;justify-content:space-between;margin-top:16px;padding:14px;background:var(--ac);color:#fff;border-radius:12px;font-weight:900;font-size:20px}
+.pay{margin-top:14px;border:1px dashed #999;border-radius:12px;padding:14px;background:#fafaf8}
+.pay p{margin:0 0 6px;font-weight:500}
 .row{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
-.row code{direction:ltr;font-family:ui-monospace,Menlo,monospace;font-size:14px;word-break:break-all;text-align:left}
-.row button{flex:none;background:var(--gold);color:#0b0b0c;border:0;border-radius:6px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer}
-.err{color:#ff9a8a;font-weight:800;margin-top:12px;min-height:24px}
-.note{color:var(--mut);font-size:14px;margin-top:10px}
-footer{padding:30px 0 90px;text-align:center;color:var(--mut);font-size:14px}
-.wa{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--gold);color:#0b0b0c;border-radius:999px;padding:12px 20px;font-weight:800;text-decoration:none;z-index:5}
-.pmsel{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pmsel button{font:inherit;font-weight:800;padding:14px 8px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}.pmsel button.on{background:var(--gold);color:#0b0b0c;border-color:var(--gold)}
-.gate{margin-top:16px;border:1px dashed var(--gold);border-radius:14px;padding:26px 16px;text-align:center;color:var(--gold)}
-#plist{margin-top:18px}
-#plist[data-p] .th,#plist[data-p] .plan{grid-template-columns:1fr 1fr}
-#plist[data-p] .plan b{font-size:30px}
-#plist[data-p="bank"] .th span:nth-child(3),#plist[data-p="bank"] .plan b:nth-of-type(2){display:none}
-#plist[data-p="lib"] .th span:nth-child(2),#plist[data-p="lib"] .plan b:nth-of-type(1){display:none}
-#plist[data-p="lib"] .chips{opacity:.3;pointer-events:none}
-.info{margin-top:12px;border:1px solid var(--gold);border-radius:12px;padding:14px;background:var(--card);line-height:1.9}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.row code{direction:ltr;font-family:ui-monospace,Menlo,monospace;font-size:14px;word-break:break-all}
+.row button{background:var(--ac);color:#fff;border:0;border-radius:6px;padding:5px 12px;font:inherit;font-size:14px;cursor:pointer}
+.dial{display:block;text-align:center;background:var(--ac);color:#fff;border-radius:10px;padding:10px;margin:10px 0;text-decoration:none;font-weight:800}
+.btn{display:block;width:100%;background:var(--ac);color:#fff;border:0;border-radius:12px;padding:15px;font:inherit;font-weight:900;font-size:18px;cursor:pointer;margin-top:14px}
+.err{color:#c0281c;font-weight:800;min-height:24px;margin-top:10px}
+.note{color:var(--mut);font-size:14px;margin:8px 0 0}
+.bar{position:fixed;right:0;left:0;bottom:0;background:var(--c);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;align-items:center;z-index:9;font-weight:900}
+.bar a{background:var(--ac);color:#fff;border-radius:10px;padding:10px 22px;text-decoration:none}
+footer{text-align:center;color:var(--mut);font-size:14px;padding:26px 0}
+footer a{color:var(--fg)}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-<symbol id="l-net"><rect width="64" height="64" rx="14" fill="#141414"/><path d="M20 12h8l8 24V12h8v40h-8l-8-24v24h-8z" fill="#e50914"/></symbol>
-<symbol id="l-sha"><rect width="64" height="64" rx="14" fill="#0f9d7a"/><text x="32" y="41" text-anchor="middle" font-family="Tajawal,Tahoma,sans-serif" font-weight="900" font-size="24" fill="#fff">شاهد</text></symbol>
+<symbol id="l-net"><rect width="64" height="64" rx="14" fill="#000"/><rect x="20" y="12" width="8" height="40" fill="#b1060f"/><rect x="36" y="12" width="8" height="40" fill="#b1060f"/><path d="M20 12h8l16 40h-8z" fill="#e50914"/></symbol>
+<symbol id="l-sha"><rect width="64" height="64" rx="14" fill="#13c27a"/><text x="32" y="40" text-anchor="middle" font-family="Tajawal,Tahoma,sans-serif" font-weight="900" font-size="23" fill="#fff">شاهد</text></symbol>
+<symbol id="l-gpt"><rect width="64" height="64" rx="14" fill="#10a37f"/><g fill="none" stroke="#fff" stroke-width="3.6"><rect x="22" y="12" width="20" height="40" rx="10"/><rect x="22" y="12" width="20" height="40" rx="10" transform="rotate(60 32 32)"/><rect x="22" y="12" width="20" height="40" rx="10" transform="rotate(120 32 32)"/></g></symbol>
+<symbol id="l-tg"><rect width="64" height="64" rx="14" fill="#2aabee"/><path d="M13 31l36-14c1.6-.6 3 .4 2.5 2.8L45 48c-.4 2-1.6 2.4-3.3 1.5l-9-6.6-4.3 4.2c-.5.5-.9.9-1.8.9l.6-9.2L44 23c.8-.7-.2-1.1-1.2-.4L22 36.6l-8.800-2.800c-1.900-.6-1.900-1.900.4-2.800z" fill="#fff"/></symbol>
 <symbol id="l-snap"><rect width="64" height="64" rx="14" fill="#fffc00"/><path d="M32 12c-7 0-11 5-11 12v5c-2 0-4 1-4 2s3 2 4 3c-1 4-5 5-7 6 0 2 4 2 6 3 1 2 1 3 3 3s4-1 6 0 3 2 3 2 2-1 3-2 5 0 6 0 2-1 3-3c2-1 6-1 6-3-2-1-6-2-7-6 1-1 4-2 4-3s-2-2-4-2v-5c0-7-4-12-11-12z" fill="#fff" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/></symbol>
-<symbol id="l-el"><rect width="64" height="64" rx="14" fill="#1a1a1c" stroke="#d4af5f" stroke-width="2"/><path d="M36 10 18 36h12l-3 18 19-28H34z" fill="#d4af5f"/></symbol>
+<symbol id="l-lib"><rect width="64" height="64" rx="14" fill="#3b3b44"/><text x="32" y="38" text-anchor="middle" font-family="Tajawal,Tahoma,sans-serif" font-weight="900" font-size="15" fill="#fff">ليبيانا</text></symbol>
+<symbol id="l-el"><rect width="64" height="64" rx="14" fill="#1a1a1c"/><path d="M36 10 18 36h12l-3 18 19-28H34z" fill="#f5b800"/></symbol>
 </svg>
 
-<div class="w"><header><b class="k">متجر كنيمو</b><a href="#order">اطلب الآن</a></header></div>
+<header><div class="w"><b>متجر كنيمو</b><a class="cb" href="#cart">السلة<span id="cn">0</span></a></div></header>
 
-<div class="w hero">
-<h1 class="k">كنيمو</h1>
-<p>اشتراكات رقمية وشحن كهرباء، تدفع وتستلم خلال دقائق.</p>
-<a class="btn" href="#prices">شاهد الأسعار</a>
-<div class="logos">
-<svg class="lg" viewBox="0 0 64 64" role="img" aria-label="نتفليكس"><use href="#l-net"/></svg>
-<svg class="lg" viewBox="0 0 64 64" role="img" aria-label="شاهد"><use href="#l-sha"/></svg>
-<svg class="lg" viewBox="0 0 64 64" role="img" aria-label="سناب شات"><use href="#l-snap"/></svg>
-<svg class="lg" viewBox="0 0 64 64" role="img" aria-label="شحن الكهرباء"><use href="#l-el"/></svg>
+<div class="hero"><div class="w">
+<h1>اشتراكاتك الرقمية بسهولة</h1>
+<p>نتفليكس، شاهد، شات جي بي تي، تليجرام، سناب شات بلس، وشحن الكهرباء.</p>
+<div class="chips"><span>رد خلال 5 دقائق إلى نصف ساعة</span><span>دفع محلي</span><span>تسليم سريع</span><span>نشتري رصيد ليبيانا</span></div>
+</div></div>
+
+<main class="w">
+<div class="tg" id="tg"><button type="button" data-p="bank">تحويل مصرفي</button><button type="button" data-p="lib">رصيد ليبيانا</button></div>
+<p class="note" id="tgn"></p>
+<h2>المنتجات</h2>
+<div class="grid" id="shop"></div>
+
+<h2 id="sell">بيع رصيد ليبيانا</h2>
+<div class="card">
+<div class="ch"><svg class="lg" viewBox="0 0 64 64"><use href="#l-lib"/></svg><div><h3>نشتري رصيدك</h3><p>كل 100 رصيد مقابل 80 د.ل تصلك على حسابك المصرفي</p></div></div>
+<label for="sa">كمية الرصيد المراد بيعه (د.ل)</label><input id="sa" type="number" inputmode="numeric" min="10">
+<label for="sc">كود خاص (اختياري)</label><input id="sc" autocomplete="off" dir="ltr" style="text-align:right">
+<p class="note" id="sr"></p>
+<div class="tot hide" id="sg"><span>ستستلم</span><span id="sv"></span></div>
+<div class="pay hide" id="sp"></div>
+<div class="sub hide" id="sf">
+<label for="sbk">اسم المصرف</label><input id="sbk" autocomplete="off">
+<label for="sac">رقم حسابك في المصرف</label><input id="sac" inputmode="numeric" dir="ltr" style="text-align:right" autocomplete="off">
+<label for="sho">اسم صاحب الحساب</label><input id="sho" autocomplete="name">
+<label for="sfr">الرقم الذي حوّلت منه الرصيد</label><input id="sfr" type="tel" inputmode="tel" dir="ltr" style="text-align:right">
 </div>
-</div>
-<div class="band">نرد على طلبك خلال 5 دقائق إلى نصف ساعة</div>
-
-<section id="prices"><div class="w">
-<h2 class="k">الأسعار</h2>
-<p class="sub">اختر طريقة الدفع أولاً لتظهر لك الأسعار النهائية.</p>
-<div class="pmsel" id="pmsel"><button type="button" data-p="bank">تحويل مصرفي</button><button type="button" data-p="lib">رصيد ليبيانا</button></div>
-<div class="gate" id="gate">اختر طريقة الدفع من الأعلى لعرض الأسعار</div>
-<div id="plist" class="hide">
-<p class="hint">اضغط على الباقة التي تريدها لتبدأ الطلب.</p>
-
-<article class="card">
-<div class="ch"><svg class="lg" viewBox="0 0 64 64"><use href="#l-net"/></svg><div><h3>نتفليكس</h3><p>اشتراك شهري</p></div></div>
-<div class="th"><span>المدة</span><span>تحويل مصرفي</span><span>رصيد ليبيانا</span></div>
-<button class="plan" data-s="net"><span>شهر</span><b>35<i>د.ل</i></b><b>45<i>د.ل</i></b></button>
-</article>
-
-<article class="card">
-<div class="ch"><svg class="lg" viewBox="0 0 64 64"><use href="#l-sha"/></svg><div><h3>شاهد</h3><p>اشتراك شهري</p></div></div>
-<div class="th"><span>المدة</span><span>تحويل مصرفي</span><span>رصيد ليبيانا</span></div>
-<button class="plan" data-s="sha"><span>شهر</span><b>30<i>د.ل</i></b><b>35<i>د.ل</i></b></button>
-</article>
-
-<article class="card">
-<div class="ch"><svg class="lg" viewBox="0 0 64 64"><use href="#l-snap"/></svg><div><h3>سناب شات بلس</h3><p>اختر المدة</p></div></div>
-<div class="th"><span>المدة</span><span>تحويل مصرفي</span><span>رصيد ليبيانا</span></div>
-<button class="plan" data-s="snap3"><span>3 شهور</span><b>135<i>د.ل</i></b><b>150<i>د.ل</i></b></button>
-<button class="plan" data-s="snap6"><span>6 شهور</span><b>270<i>د.ل</i></b><b>300<i>د.ل</i></b></button>
-</article>
-
-<article class="card">
-<div class="ch"><svg class="lg" viewBox="0 0 64 64"><use href="#l-el"/></svg><div><h3>شحن عدادات الكهرباء</h3><p>اختر المبلغ</p></div></div>
-<div class="chips">
-<button class="chip" data-s="elec" data-a="50">50<i>د.ل</i></button>
-<button class="chip" data-s="elec" data-a="100">100<i>د.ل</i></button>
-<button class="chip" data-s="elec" data-a="150">150<i>د.ل</i></button>
-<button class="chip" data-s="elec" data-a="200">200<i>د.ل</i></button>
-</div>
-<span class="tag">تحويل مصرفي فقط</span>
-</article>
-</div>
-</div></section>
-
-<section><div class="w">
-<h2 class="k">كيف يتم الطلب</h2>
-<p class="sub"></p>
-<ol>
-<li>اختر الباقة وطريقة الدفع.</li>
-<li>حوّل المبلغ حسب البيانات التي تظهر لك.</li>
-<li>أرسل طلبك عبر واتساب.</li>
-<li>نؤكد الدفع ونسلّم طلبك خلال 5 دقائق إلى نصف ساعة.</li>
-</ol>
-</div></section>
-
-<section id="order"><div class="w">
-<h2 class="k">اطلب الآن</h2>
-<label for="svc">الخدمة</label>
-<select id="svc"><option value="">اختر الخدمة</option><option value="net">نتفليكس (شهر)</option><option value="sha">شاهد (شهر)</option><option value="snap3">سناب شات بلس (3 شهور)</option><option value="snap6">سناب شات بلس (6 شهور)</option><option value="elec">شحن عداد الكهرباء</option></select>
-
-<label for="pm">طريقة الدفع</label>
-<select id="pm"><option value="">اختر طريقة الدفع</option><option value="bank">تحويل مصرفي</option><option value="lib">رصيد ليبيانا</option></select>
-
-<div id="elecf" class="hide">
-<label for="meter">رقم العداد</label><input id="meter" inputmode="numeric" autocomplete="off">
-<label for="amt">المبلغ المطلوب شحنه</label><select id="amt"><option value="">اختر المبلغ</option><option value="50">50 د.ل</option><option value="100">100 د.ل</option><option value="150">150 د.ل</option><option value="200">200 د.ل</option></select>
-<p class="note">شحن الكهرباء بالتحويل المصرفي فقط.</p>
+<div class="err" id="serr" role="alert"></div>
+<button class="btn hide" id="ssend" type="button">أرسل طلب البيع عبر واتساب</button>
 </div>
 
+<h2 id="cart">سلة الطلب</h2>
+<div class="card">
+<p class="note" id="empty" style="margin:0">السلة فارغة، أضف منتجاً من الأعلى.</p>
+<div id="items"></div>
+<div id="form" class="hide">
+<label for="ph">رقم هاتفك للتواصل</label><input id="ph" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" style="text-align:right">
 <label for="nm">الاسم (اختياري)</label><input id="nm" autocomplete="name">
-<label for="ph">رقم هاتفك</label><input id="ph" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" style="text-align:right">
-
-<div class="tot hide" id="tot"></div>
-<div class="pay hide" id="pay"></div>
+<div class="sub hide" id="elg"><label for="meter">رقم عداد الكهرباء</label><input id="meter" inputmode="numeric" autocomplete="off"></div>
+<div class="sub hide" id="tgg"><label for="tph">رقم هاتف حساب تليجرام</label><input id="tph" type="tel" inputmode="tel" dir="ltr" style="text-align:right"><label for="tem">البريد الإلكتروني</label><input id="tem" type="email" inputmode="email" dir="ltr" style="text-align:right"></div>
+<div class="tot"><span>الإجمالي</span><span id="tt"></span></div>
+<div class="pay" id="pay"></div>
 <div class="err" id="err" role="alert"></div>
-<button class="btn" id="send" type="button" style="width:100%;margin-top:8px">أرسل الطلب عبر واتساب</button>
+<button class="btn" id="send" type="button">أرسل الطلب عبر واتساب</button>
 <p class="note">حوّل المبلغ أولاً، ثم اضغط إرسال ليفتح واتساب برسالة طلبك. لن يبدأ التنفيذ قبل تأكيد الدفع.</p>
-</div></section>
+</div>
+</div>
+</main>
 
-<footer><div class="w">متجر كنيمو · ليبيا<br>واتساب: 0928617654</div></footer>
-<a class="wa" href="https://wa.me/218928617654" target="_blank" rel="noopener">واتساب</a>
+<footer>متجر كنيمو · ليبيا<br><a href="https://wa.me/218928617654" target="_blank" rel="noopener">واتساب: 0928617654</a></footer>
+<div class="bar hide" id="bar"><span id="bt"></span><a href="#cart">إتمام الطلب</a></div>
 
 <script>
 var WA="218928617654";
-var S={net:{n:"نتفليكس (شهر)",bank:35,lib:45},sha:{n:"شاهد (شهر)",bank:30,lib:35},snap3:{n:"سناب شات بلس (3 شهور)",bank:135,lib:150},snap6:{n:"سناب شات بلس (6 شهور)",bank:270,lib:300},elec:{n:"شحن عداد الكهرباء"}};
+var G=[{id:"net",n:"نتفليكس",d:"اشتراك شهري",s:"l-net"},{id:"sha",n:"شاهد",d:"اشتراك شهري",s:"l-sha"},{id:"gpt",n:"شات جي بي تي",d:"اشتراك شهري",s:"l-gpt"},{id:"tg",n:"تليجرام",d:"تفعيل الحساب، المطلوب رقم الهاتف والبريد",s:"l-tg"},{id:"snap",n:"سناب شات بلس",d:"اختر المدة",s:"l-snap"},{id:"el",n:"شحن عدادات الكهرباء",d:"بالتحويل المصرفي فقط",s:"l-el"}];
+var I=[{id:"net",g:"net",l:"شهر",b:35,n:45,nm:"نتفليكس (شهر)"},{id:"sha",g:"sha",l:"شهر",b:25,n:35,nm:"شاهد (شهر)"},{id:"gpt",g:"gpt",l:"شهر",b:300,n:350,nm:"شات جي بي تي (شهر)"},{id:"tg",g:"tg",l:"تفعيل",b:30,n:35,nm:"تفعيل تليجرام"},{id:"s3",g:"snap",l:"3 شهور",b:135,n:150,nm:"سناب شات بلس (3 شهور)"},{id:"s6",g:"snap",l:"6 شهور",b:270,n:300,nm:"سناب شات بلس (6 شهور)"},{id:"s12",g:"snap",l:"سنة",b:150,n:150,nm:"سناب شات بلس (سنة)",note:"بشرط أن يكون حسابك App Store أو Google ليبي"},{id:"e50",g:"el",l:"50 د.ل",b:50,n:null,nm:"شحن كهرباء 50 د.ل"},{id:"e100",g:"el",l:"100 د.ل",b:100,n:null,nm:"شحن كهرباء 100 د.ل"},{id:"e150",g:"el",l:"150 د.ل",b:150,n:null,nm:"شحن كهرباء 150 د.ل"},{id:"e200",g:"el",l:"200 د.ل",b:200,n:null,nm:"شحن كهرباء 200 د.ل"}];
+var cart={},pm="bank";
 var $=function(i){return document.getElementById(i)};
+function it(id){return I.filter(function(x){return x.id===id})[0]}
+function has(g){return Object.keys(cart).some(function(k){return it(k).g===g})}
+function md(){return has("el")?"bank":pm}
+function pr(x,m){return(m==="lib"&&x.n!=null)?x.n:x.b}
 function cp(t,b){try{navigator.clipboard.writeText(t).then(function(){var o=b.textContent;b.textContent="تم النسخ";setTimeout(function(){b.textContent=o},1500)})}catch(e){}}
 function rows(a){return a.map(function(r){return '<div class="row"><span>'+r[0]+'</span>'+(r[2]?'<code>'+r[1]+'</code><button type="button" data-c="'+r[1]+'">نسخ</button>':'<b>'+r[1]+'</b>')+'</div>'}).join("")}
-function showPm(p){
-  document.querySelectorAll("#pmsel button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-p")===p)});
-  if(p){$("plist").setAttribute("data-p",p);$("plist").classList.remove("hide");$("gate").classList.add("hide")}
+function shop(){
+  $("shop").innerHTML=G.map(function(g){
+    return '<article class="card"><div class="ch"><svg class="lg" viewBox="0 0 64 64"><use href="#'+g.s+'"/></svg><div><h3>'+g.n+'</h3><p>'+g.d+'</p></div></div>'+
+    I.filter(function(x){return x.g===g.id}).map(function(x){
+      return '<div class="pl"><span>'+x.l+(x.note?'<small>'+x.note+'</small>':'')+'</span><b>'+pr(x,pm)+'<i>د.ل</i></b><button type="button" data-a="'+x.id+'">أضف</button></div>'}).join("")+'</article>'}).join("");
 }
-function setPm(p){$("pm").value=p;try{localStorage.setItem("kpm",p)}catch(e){}upd()}
-function upd(){
-  var s=$("svc").value;
-  $("pm").querySelector('option[value="lib"]').disabled=(s==="elec");
-  if(s==="elec")$("pm").value="bank";
-  var p=$("pm").value,t=$("tot"),y=$("pay");
-  showPm(p);
-  $("elecf").classList.toggle("hide",s!=="elec");
-  var price=null,txt="";
-  if(s&&S[s]&&S[s][p]){price=S[s][p];txt=price+" د.ل"}
-  else if(s==="elec"){var a=parseFloat($("amt").value);txt=a>0?a+" د.ل":"اختر المبلغ المطلوب"}
-  if(s&&txt){t.classList.remove("hide");t.innerHTML=txt+"<span>المبلغ المطلوب تحويله</span>"}else t.classList.add("hide");
-  if(p==="bank"){y.classList.remove("hide");y.innerHTML="<p>حوّل المبلغ إلى:</p>"+rows([["المصرف","مصرف شمال أفريقيا"],["اسم صاحب الحساب","محمد كنيمر"],["رقم الحساب","009011564777012",1],["رقم الآيبان","LY09007009009011564777012",1]])}
-  else if(p==="lib"){y.classList.remove("hide");
-    if(price){var pt=[],r=Math.round(price*100)/100;while(r>0){var a1=Math.min(50,r);pt.push(a1);r=Math.round((r-a1)*100)/100}
-      var h="<p>"+(pt.length>1?"الحد الأقصى للتحويل 50 د.ل، لذلك نفّذ "+pt.length+" تحويلات منفصلة، كل واحد برمزه:":"اتصل بالرمز التالي من خط ليبيانا الخاص بك:")+"</p>";
-      pt.forEach(function(a2,i){var cd="*122*0928617654*"+Math.round(a2*1000)+"*1#";h+=(pt.length>1?"<p class='note'><b>التحويل "+(i+1)+" من "+pt.length+" ("+a2+" د.ل)</b></p>":"")+rows([["الرمز",cd,1]])+'<a class="btn" style="display:block;text-align:center;margin:12px 0" href="tel:'+cd.replace("#","%23")+'">اتصل الآن</a>'});
-      y.innerHTML=h}
-    else{y.innerHTML="<p>اختر الخدمة لإظهار رمز الاتصال.</p>"}}
-  else y.classList.add("hide");
-  y.querySelectorAll("button").forEach(function(b){b.onclick=function(){cp(b.getAttribute("data-c"),b)}});
+function render(){
+  var m=md(),ks=Object.keys(cart),tot=0,cnt=0;
+  document.querySelectorAll("#tg button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-p")===m)});
+  $("tgn").textContent=has("el")?"السلة تحتوي شحن كهرباء، لذلك الدفع بالتحويل المصرفي فقط.":"";
+  $("items").innerHTML=ks.map(function(k){var x=it(k),q=cart[k],p=pr(x,m)*q;tot+=p;cnt+=q;
+    return '<div class="ci"><span>'+x.nm+'</span><div class="q"><button type="button" data-m="'+k+'">−</button><b>'+q+'</b><button type="button" data-a="'+k+'">+</button></div><b>'+p+' د.ل</b></div>'}).join("");
+  $("empty").classList.toggle("hide",ks.length>0);
+  $("form").classList.toggle("hide",!ks.length);
+  $("elg").classList.toggle("hide",!has("el"));
+  $("tgg").classList.toggle("hide",!has("tg"));
+  $("cn").textContent=cnt;$("tt").textContent=tot+" د.ل";
+  $("bar").classList.toggle("hide",!ks.length);$("bt").textContent=cnt+" منتج · "+tot+" د.ل";
+  var y=$("pay");
+  if(!ks.length){y.innerHTML="";return}
+  if(m==="bank"){y.innerHTML="<p>حوّل "+tot+" د.ل إلى:</p>"+rows([["المصرف","مصرف شمال أفريقيا"],["اسم صاحب الحساب","محمد كنيمو"],["رقم الحساب","009011564777012",1],["رقم الآيبان","LY09007009009011564777012",1]])}
+  else{var pt=[],r=tot;while(r>0){var a=Math.min(50,r);pt.push(a);r-=a}
+    var h="<p>"+(pt.length>1?"الحد الأقصى للتحويل 50 د.ل، لذلك نفّذ "+pt.length+" تحويلات منفصلة، كل واحد برمزه:":"اتصل بالرمز التالي من خط ليبيانا الخاص بك:")+"</p>";
+    pt.forEach(function(a2,i){var cd="*122*0928617654*"+Math.round(a2*1000)+"*1#";h+=(pt.length>1?"<p class='note'><b>التحويل "+(i+1)+" من "+pt.length+" ("+a2+" د.ل)</b></p>":"")+rows([["الرمز",cd,1]])+'<a class="dial" href="tel:'+cd.replace("#","%23")+'">اتصل الآن</a>'});
+    y.innerHTML=h}
 }
-["svc","pm","amt"].forEach(function(i){$(i).addEventListener("change",upd)});
-document.querySelectorAll("#pmsel button").forEach(function(b){b.addEventListener("click",function(){setPm(b.getAttribute("data-p"))})});
-try{var sp=localStorage.getItem("kpm");if(sp==="bank"||sp==="lib")setPm(sp)}catch(e){}
-document.querySelectorAll("[data-s]").forEach(function(b){b.addEventListener("click",function(){
-  $("svc").value=b.getAttribute("data-s");
-  if(b.getAttribute("data-a"))$("amt").value=b.getAttribute("data-a");
-  upd();$("order").scrollIntoView({behavior:"smooth"});
-})});
+document.addEventListener("click",function(e){
+  var t=e.target.closest("button,a");if(!t)return;
+  var a=t.getAttribute("data-a"),m=t.getAttribute("data-m"),p=t.getAttribute("data-p"),c=t.getAttribute("data-c");
+  if(a){cart[a]=(cart[a]||0)+1;render()}
+  else if(m){cart[m]--;if(cart[m]<1)delete cart[m];render()}
+  else if(p){pm=p;try{localStorage.setItem("kpm",p)}catch(x){}shop();render()}
+  else if(c)cp(c,t);
+});
 $("send").addEventListener("click",function(){
-  var s=$("svc").value,p=$("pm").value,nm=$("nm").value.trim(),ph=$("ph").value.trim(),e=$("err");
-  if(!s){e.textContent="اختر الخدمة أولاً.";return}
-  if(!p){e.textContent="اختر طريقة الدفع.";return}
-  if(s==="elec"){if(!$("meter").value.trim()){e.textContent="أدخل رقم العداد.";return}if(!(parseFloat($("amt").value)>0)){e.textContent="اختر المبلغ المطلوب شحنه.";return}}
-  if(ph.replace(/\D/g,"").length<9){e.textContent="أدخل رقم هاتف صحيح.";return}
+  var e=$("err"),ks=Object.keys(cart),m=md(),ph=$("ph").value.trim(),nm=$("nm").value.trim(),tot=0;
+  if(!ks.length){e.textContent="السلة فارغة.";return}
+  if(ph.replace(/\D/g,"").length<9){e.textContent="أدخل رقم هاتف صحيح للتواصل.";return}
+  if(has("el")&&!$("meter").value.trim()){e.textContent="أدخل رقم عداد الكهرباء.";return}
+  if(has("tg")){if($("tph").value.replace(/\D/g,"").length<9){e.textContent="أدخل رقم هاتف حساب تليجرام.";return}if(!/^\S+@\S+\.\S+$/.test($("tem").value.trim())){e.textContent="أدخل بريداً إلكترونياً صحيحاً.";return}}
   e.textContent="";
-  var L=["طلب جديد من متجر كنيمو","الخدمة: "+S[s].n,"طريقة الدفع: "+(p==="bank"?"تحويل مصرفي":"رصيد ليبيانا")];
-  if(S[s][p])L.push("السعر: "+S[s][p]+" د.ل");
-  if(p==="lib"&&S[s][p]>50)L.push("عدد تحويلات ليبيانا: "+Math.ceil(S[s][p]/50));
-  if(s==="elec"){L.push("رقم العداد: "+$("meter").value.trim());L.push("المبلغ: "+$("amt").value+" د.ل")}
+  var L=["طلب جديد من متجر كنيمو"];
+  ks.forEach(function(k){var x=it(k),q=cart[k];tot+=pr(x,m)*q;L.push("- "+x.nm+(q>1?" × "+q:"")+": "+pr(x,m)*q+" د.ل")});
+  L.push("الإجمالي: "+tot+" د.ل","طريقة الدفع: "+(m==="bank"?"تحويل مصرفي":"رصيد ليبيانا"));
+  if(m==="lib"&&tot>50)L.push("عدد تحويلات ليبيانا: "+Math.ceil(tot/50));
+  if(has("el"))L.push("رقم العداد: "+$("meter").value.trim());
+  if(has("tg")){L.push("هاتف تليجرام: "+$("tph").value.trim());L.push("البريد: "+$("tem").value.trim())}
+  if(cart.s12)L.push("ملاحظة: سناب سنة بشرط حساب App Store أو Google ليبي");
   if(nm)L.push("الاسم: "+nm);
-  L.push("الهاتف: "+ph);
+  L.push("هاتف التواصل: "+ph);
   window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(L.join("\n")),"_blank");
 });
+function sr(){return $("sc").value.trim()==="83"?0.83:0.8}
+function supd(){
+  var a=parseInt($("sa").value,10)||0,r=sr(),pc=Math.round(r*100);
+  $("sr").textContent=r>0.8?"تم تفعيل السعر الخاص: كل 100 رصيد مقابل "+pc+" د.ل.":"السعر: كل 100 رصيد مقابل "+pc+" د.ل.";
+  var ok=a>=10;
+  ["sg","sp","sf","ssend"].forEach(function(i){$(i).classList.toggle("hide",!ok)});
+  if(!ok){$("sr").textContent+=" الحد الأدنى للبيع 10 د.ل.";return}
+  $("sv").textContent=(Math.round(a*r*100)/100)+" د.ل";
+  var pt=[],q=a;while(q>0){var x=Math.min(50,q);pt.push(x);q-=x}
+  var h="<p>"+(pt.length>1?"حوّل رصيدك إلى رقمنا بـ "+pt.length+" تحويلات منفصلة (الحد الأقصى 50 د.ل للتحويل)، كل واحد برمزه:":"حوّل رصيدك إلى رقمنا بالرمز التالي:")+"</p>";
+  pt.forEach(function(v,i){var cd="*122*0928617654*"+Math.round(v*1000)+"*1#";h+=(pt.length>1?"<p class='note'><b>التحويل "+(i+1)+" من "+pt.length+" ("+v+" د.ل)</b></p>":"")+rows([["الرمز",cd,1]])+'<a class="dial" href="tel:'+cd.replace("#","%23")+'">اتصل الآن</a>'});
+  $("sp").innerHTML=h;
+}
+["sa","sc"].forEach(function(i){$(i).addEventListener("input",supd)});
+$("ssend").addEventListener("click",function(){
+  var e=$("serr"),a=parseInt($("sa").value,10)||0,r=sr();
+  if(a<10){e.textContent="أدخل كمية رصيد لا تقل عن 10 د.ل.";return}
+  if(!$("sbk").value.trim()){e.textContent="أدخل اسم المصرف.";return}
+  if($("sac").value.trim().length<4){e.textContent="أدخل رقم حسابك في المصرف.";return}
+  if(!$("sho").value.trim()){e.textContent="أدخل اسم صاحب الحساب.";return}
+  if($("sfr").value.replace(/\D/g,"").length<9){e.textContent="أدخل الرقم الذي حوّلت منه الرصيد.";return}
+  e.textContent="";
+  var L=["طلب بيع رصيد ليبيانا لمتجر كنيمو","كمية الرصيد: "+a+" د.ل","السعر: كل 100 مقابل "+Math.round(r*100)+" د.ل","المبلغ المستحق: "+(Math.round(a*r*100)/100)+" د.ل"];
+  if(a>50)L.push("عدد التحويلات: "+Math.ceil(a/50));
+  L.push("اسم المصرف: "+$("sbk").value.trim(),"رقم الحساب: "+$("sac").value.trim(),"اسم صاحب الحساب: "+$("sho").value.trim(),"الرقم الذي حُوّل منه الرصيد: "+$("sfr").value.trim());
+  window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(L.join("\n")),"_blank");
+});
+try{var sp=localStorage.getItem("kpm");if(sp==="bank"||sp==="lib")pm=sp}catch(x){}
+shop();render();
 </script>
 </body>
 </html>
